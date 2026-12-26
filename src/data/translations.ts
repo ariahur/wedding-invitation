@@ -722,7 +722,7 @@ export const translations: Record<Language, Translations> = {
           label: "신부측",
           accounts: [
             { role: "신부", name: "허다영", bank: "국민", account: "777502 04 182286" },
-            { role: "신부 아버지", name: "허윤", bank: "하나", account: "148 890003 85707" },
+            { role: "신부 아버지", name: "허윤", bank: "국민", account: "451201 01 170828" },
             { role: "신부 어머니", name: "황영식", bank: "국민", account: "455425 96 110684" },
           ],
         },
@@ -1103,7 +1103,7 @@ export const translations: Record<Language, Translations> = {
           label: "Bride",
           accounts: [
             { role: "Bride", name: "Dayeong Hur", bank: "KB Kookmin", account: "777502 04 182286" },
-            { role: "Bride's Father", name: "Yun Hur", bank: "Hana", account: "148 890003 85707" },
+            { role: "Bride's Father", name: "Yun Hur", bank: "KB Kookmin", account: "451201 01 170828" },
             { role: "Bride's Mother", name: "Youngsik Hwang", bank: "KB Kookmin", account: "455425 96 110684" },
           ],
         },
